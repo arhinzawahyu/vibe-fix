@@ -1,6 +1,6 @@
 ---
 name: vibe-fix
-description: Perbaikan menyeluruh aplikasi web yang terasa lambat atau tampil seperti buatan AI. Mengukur LCP/INP/CLS dulu, lalu menyapu 65 poin: database, API, delivery, gambar, frontend, desain visual, kelengkapan produk, dan copywriting. Pakai saat user bilang aplikasinya lemot, halaman berat, Lighthouse merah, loading lama, atau bilang tampilannya kelihatan AI, template, generic, vibe coded, butuh audit performa, atau minta redesign UI supaya terlihat buatan manusia. Triggers: app terasa lambat, optimize performance, page speed, slow app, performance audit, vibe coded, AI looking UI, redesign landing page.
+description: Perbaikan menyeluruh aplikasi web yang terasa lambat atau tampil seperti buatan AI. Mengukur LCP/INP/CLS dulu, lalu menyapu 65 poin: database, API, delivery, gambar, frontend, desain visual, kelengkapan produk, dan copywriting. Pakai saat user bilang aplikasinya lemot, halaman berat, Lighthouse merah, loading lama, atau bilang tampilannya kelihatan AI, template, generic, vibe coded, butuh audit performa, atau minta redesign UI supaya terlihat buatan manusia. Triggers include app terasa lambat, optimize performance, page speed, slow app, performance audit, vibe coded, AI looking UI, redesign landing page.
 ---
 
 # vibe-fix
